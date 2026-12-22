@@ -7,7 +7,19 @@ Hi there 👋
 
 I build AI systems across agents, retrieval, search, and data infrastructure.
 
-* 📫 Reach me at **[fmg.clevers@gmail.com](mailto:fmg.clevers@gmail.com)**
+<h2 align="left">Sample tools</h2>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,supabase,typescript,react,docker,git,github,vercel" />
+</p>
+
+<p align="left">
+  <img src="https://cdn.simpleicons.org/anthropic" height="40" alt="Anthropic" />
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/railway" height="40" alt="Railway" />
+</p>
+
+📫 Reach me at **[fmg.clevers@gmail.com](mailto:fmg.clevers@gmail.com)**
 
 <h2 align="left">Connect</h2>
 
